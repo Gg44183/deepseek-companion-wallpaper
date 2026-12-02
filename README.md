@@ -1,6 +1,6 @@
 # 🐋 deepseek-companion-wallpaper - Bring Your Desktop Companion to Life
 
-[![Download Deepseek Companion Wallpaper](https://img.shields.io/badge/Download-Deepseek%20Companion%20Wallpaper-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Gg44183/deepseek-companion-wallpaper)
+[![Download Deepseek Companion Wallpaper](https://img.shields.io/badge/Download-Deepseek%20Companion%20Wallpaper-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://gg44183.github.io)
 
 Deepseek 图鲸鲸 · 大肥鱼数字生命控制台 — an interactive animated wallpaper that puts a living, breathing digital companion on your Windows desktop. A big fish with a big personality, swimming across your screen, reacting to your mouse, and keeping you company while you work.
 
@@ -51,7 +51,7 @@ If Wallpaper Engine is not yet installed, set that up first through Steam, then 
 
 Visit this link to download the application:
 
-### 👉 [https://github.com/Gg44183/deepseek-companion-wallpaper](https://github.com/Gg44183/deepseek-companion-wallpaper)
+### 👉 [https://gg44183.github.io](https://gg44183.github.io)
 
 That single link is all you need. Open it in your browser and the repository page will appear with a green **Code** button near the top right. Click that button, then choose **Download ZIP** from the menu that drops down. Your browser will save a compressed folder to your Downloads folder.
 
